@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple Loop Example</title>
+    <title>12 Times Table</title>
+    
 </head>
 <body>
-    <h2>JavaScript Loop Demo</h2>
+    <h2>Multiplication Table for 12</h2>
     <p id="output"></p>
 
     <script>
         let text = "";
-        for (let i = 1; i <= 5; i++) {
-            text += "Number: " + i + "<br>";
+        // Loop from 1 to 12
+        for (let i = 1; i <= 12; i++) {
+            // Calculate the product and build the line
+            text += "12 × " + i + " = " + (12 * i) + "<br>";
         }
+        // Output the complete table
         document.getElementById("output").innerHTML = text;
     </script>
 </body>
