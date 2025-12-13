@@ -1,22 +1,57 @@
-<!DOCTYPE html>
+HTML<!DOCTYPE html>
 <html>
 <head>
     <title>12 Times Table</title>
-    
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7fa;
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+        .container {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+        .table {
+            font-size: 1.4em;
+            line-height: 2.2;
+            color: #2c3e50;
+            text-align: center;
+            background-color: #eef2f7;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
-    <h2>Multiplication Table for 12</h2>
-    <p id="output"></p>
+
+    <div class="container">
+        <h2>12 Times Table</h2>
+        <div class="table" id="output"></div>
+    </div>
 
     <script>
         let text = "";
-        // Loop from 1 to 12
         for (let i = 1; i <= 12; i++) {
-            // Calculate the product and build the line
-            text += "12 × " + i + " = " + (12 * i) + "<br>";
+            text += `<span class="highlight">12</span> × ${i} = <strong>${12 * i}</strong><br>`;
         }
-        // Output the complete table
         document.getElementById("output").innerHTML = text;
     </script>
+
 </body>
 </html>
